@@ -1,0 +1,83 @@
+# 🎯 שלב 1 — להבין מה זה return בכלל
+
+## תרגיל 1: מה יודפס?
+
+function test1() {
+  console.log("Hello");
+}
+
+const result = test1();
+console.log(result);
+
+👉 שאלות:
+
+* מה יודפס?
+* למה `result` הוא מה שהוא?
+
+## תרגיל 2: עם return
+
+function test2() {
+  return "Hello";
+}
+
+const result = test2();
+console.log(result);
+
+👉 שאלות:
+
+* מה ההבדל מתרגיל 1?
+* מתי נשתמש ב־return במקום console.log?
+
+# 🧠 שלב 2 — מתי חייבים return
+
+## תרגיל 3: תקן את הפונקציה
+
+function sum(a, b) {
+  a + b;
+}
+
+const result = sum(3, 5);
+console.log(result);
+
+👉 המשימה:
+
+* למה זה לא עובד?
+* תתקן
+
+
+## תרגיל 4: פונקציה שמשתמשים בה בתוך משתנה
+
+function multiply(a, b) {
+  // להשלים
+}
+
+const total = multiply(4, 5);
+console.log(total);
+
+## תרגיל 5: פעולה בלבד
+
+function greet(name) {
+  console.log("Hello " + name);
+}
+
+👉 שאלות:
+
+* למה כאן לא חייבים return?
+* מה הפונקציה "עושה"?
+
+
+## תרגיל 6: מה ההבדל?
+
+function greet1(name) {
+  return "Hello " + name;
+}
+
+function greet2(name) {
+  console.log("Hello " + name);
+}
+
+
+👉 שאלות:
+
+* מה ההבדל ביניהן?
+* מתי נשתמש בכל אחת?
